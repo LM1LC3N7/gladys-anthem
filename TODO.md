@@ -45,6 +45,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; https://www.anthemav.com/terms-and-conditions: logos only with express written permission, promotional use of assets granted to Authorized Anthem Dealers only; trademark notice kept
 - **Version 0.1.0** set by hand once (package.json, lock, manifest,
   `docker_image`); the Release workflow owns it from now on.
 - **Protocol**: the official sheet "MRX x40, AVM 70/90 IP & RS-232" v5

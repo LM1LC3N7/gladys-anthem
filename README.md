@@ -48,3 +48,5 @@ The tests run against a fake Anthem device on the loopback interface
 
 Apache-2.0, see [LICENSE](LICENSE). Third-party notices:
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Anthem and its logo are trademarks of Paradigm Electronics Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Paradigm Electronics Inc.

@@ -123,3 +123,5 @@ Everything stays on your local network. The integration keeps in `/data` the
 devices it found (address, model, zones, input names), the last volume cap,
 and the Power off / Mute commands not confirmed yet. No account, no password,
 no cloud.
+
+Anthem and its logo are trademarks of Paradigm Electronics Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Paradigm Electronics Inc.

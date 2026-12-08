@@ -134,3 +134,5 @@ Tout reste sur votre réseau local. L'intégration garde dans `/data` les
 appareils trouvés (adresse, modèle, zones, noms des entrées), le dernier
 plafond de volume, et les commandes Power off / Mute pas encore confirmées.
 Aucun compte, aucun mot de passe, aucun cloud.
+
+Anthem et son logo sont des marques de Paradigm Electronics Inc. Cette intégration est non officielle, sans lien avec Paradigm Electronics Inc ni approuvée par Paradigm Electronics Inc.
